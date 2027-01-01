@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fr" data-theme="dark">
     <head>
+        <!-- metadata -->
         <meta charset="UTF-8" />
         <title>David Legrand - davlgd.fr</title>
         <meta
@@ -14,8 +15,6 @@
         <meta name="author" content="David Legrand" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content="index, follow" />
-        <meta name="theme-color" content="#0a0e12" />
-        <link rel="canonical" href="https://www.davlgd.fr/" />
 
         <!-- Open Graph -->
         <meta property="og:url" content="https://www.davlgd.fr/" />
@@ -29,11 +28,11 @@
         />
         <meta
             property="og:image"
-            content="https://www.davlgd.fr/assets/images/davlgd.jpg"
+            content="https://www.davlgd.fr/assets/images/journal-home.png"
         />
-        <meta property="og:image:width" content="1916" />
-        <meta property="og:image:height" content="821" />
-        <meta property="og:image:alt" content="davlgd.fr" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="David Legrand, journal personnel" />
 
         <!-- Twitter Card -->
         <meta name="twitter:card" content="summary_large_image" />
@@ -46,7 +45,7 @@
         />
         <meta
             name="twitter:image"
-            content="https://www.davlgd.fr/assets/images/davlgd.jpg"
+            content="https://www.davlgd.fr/assets/images/journal-home.png"
         />
 
         <!-- JSON-LD Schema -->
@@ -72,236 +71,203 @@
                 ]
             }
         </script>
-
-        <link rel="stylesheet" href="assets/fonts/fonts.css" />
-        <link rel="stylesheet" href="assets/fontawesome/css/all.min.css" />
-        <link rel="stylesheet" href="assets/style.css" />
+<!-- journal -->
+        <link rel="canonical" href="https://www.davlgd.fr/">
+        <meta name="theme-color" content="#141e25">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="assets/d.svg">
         <script>
-            (function () {
-                try {
-                    var t = localStorage.getItem("theme") || "dark";
-                    document.documentElement.setAttribute("data-theme", t);
-                } catch (e) {}
-            })();
+            try {
+                const saved = localStorage.getItem('theme');
+                const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+                document.querySelector('meta[name=theme-color]').content = dark ? '#141e25' : '#f4f6f3';
+            } catch {}
         </script>
+        <link rel="stylesheet" href="assets/fonts/fonts.css">
+        <link rel="stylesheet" href="assets/style.css">
+        <script defer src="assets/journal.js"></script>
     </head>
-
-    <body>
-        <header class="topbar">
-            <a class="brand" href="/">
-                <span class="glyph">d</span>
-                <span>davlgd</span>
-                <span class="path">
-                    <span class="sep">~/</span>home
-                </span>
-                <span class="cursor"></span>
-            </a>
-            <button
-                class="theme-toggle"
-                type="button"
-                aria-label="Toggle theme"
-            >
-                ☀
-            </button>
-        </header>
-
-        <div class="page">
-            <header class="header">
-                <div class="greet">$ whoami</div>
-                <h1 class="site-title">
-                    David <span class="glow">Legrand</span>
-                </h1>
-                <p class="site-tagline">
-                    VP of AI @
-                    <a
-                        href="https://www.clever.cloud"
-                        target="_blank"
-                        rel="noopener"
-                        >Clever Cloud</a
-                    >
-                </p>
-                <p class="site-description">
-                    Infrastructure, cloud et open source
-                </p>
-            </header>
-
-            <nav class="links-section">
-                <a
-                    href="https://github.com/davlgd"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-github"></em
-                    ></span>
-                    <span class="link-title">GitHub</span>
-                </a>
-                <a
-                    href="https://framagit.org/davlgd/"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-gitlab"></em
-                    ></span>
-                    <span class="link-title">GitLab</span>
-                </a>
-                <a
-                    href="https://labs.davlgd.com"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-solid fa-flask"></em
-                    ></span>
-                    <span class="link-title">Tech Blog</span>
-                </a>
-                <a
-                    href="https://bsky.app/profile/davlgd.fr"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-bluesky"></em
-                    ></span>
-                    <span class="link-title">Bluesky</span>
-                </a>
-                <a
-                    href="https://www.linkedin.com/in/davlgd/"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-linkedin"></em
-                    ></span>
-                    <span class="link-title">LinkedIn</span>
-                </a>
-                <a
-                    href="https://x.com/davlgd"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-x-twitter"></em
-                    ></span>
-                    <span class="link-title">ex-Twitter</span>
-                </a>
-            </nav>
-
-            <section class="posts">
-                <h2 class="section-title">ls billets/</h2>
-                <ul class="posts-list">
-                    <li class="post-item">
-                        <a href="2026.html" class="post-link">
-                            <span class="post-title">2026</span>
-                            <span class="post-date">1 janvier 2026</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="43.html" class="post-link">
-                            <span class="post-title">43</span>
-                            <span class="post-date">2 octobre 2025</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="Thierry.html" class="post-link">
-                            <span class="post-title">Thierry</span>
-                            <span class="post-date">14 juillet 2025</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="2025.html" class="post-link">
-                            <span class="post-title">2025</span>
-                            <span class="post-date">1 janvier 2025</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="42.html" class="post-link">
-                            <span class="post-title">42</span>
-                            <span class="post-date">2 octobre 2024</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="42-ia.html" class="post-link">
-                            <span class="post-title">42 ans : La réponse à tout ?</span>
-                            <span class="post-date">2 octobre 2024</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="2024.html" class="post-link">
-                            <span class="post-title">2024</span>
-                            <span class="post-date">1 janvier 2024</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="on-my-way-to-42.html" class="post-link">
-                            <span class="post-title">On my way to 42</span>
-                            <span class="post-date">2 octobre 2023</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="2023.html" class="post-link">
-                            <span class="post-title">2023</span>
-                            <span class="post-date">1 janvier 2023</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="40.html" class="post-link">
-                            <span class="post-title">40 ans, toujours vivant !</span>
-                            <span class="post-date">2 octobre 2022</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="une-nouvelle-aventure.html" class="post-link">
-                            <span class="post-title">Une nouvelle aventure</span>
-                            <span class="post-date">1 mars 2022</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="une-page-se-tourne.html" class="post-link">
-                            <span class="post-title">Une page se tourne</span>
-                            <span class="post-date">1 janvier 2022</span>
-                        </a>
-                    </li>
-                    <li class="post-item">
-                        <a href="39.html" class="post-link">
-                            <span class="post-title">Et s'il ne me restait qu'un an à vivre ?</span>
-                            <span class="post-date">2 octobre 2021</span>
-                        </a>
-                    </li>
-                </ul>
-            </section>
+<body>
+<a class="skip" href="#journal">Aller au contenu</a>
+<div class="progress"></div>
+<header>
+  <a class="signature" href="index.html">David Legrand<span>.</span></a>
+  <span class="label">Journal personnel</span>
+  <nav aria-label="Navigation principale">
+    <a href="#billets">Billets</a>
+    <a href="#a-propos">À propos</a>
+    <a href="https://labs.davlgd.com/" hreflang="en">Labs</a>
+  </nav>
+  <button class="toggle" type="button" aria-label="Mode sombre" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path class="moon" d="M21 14A9 9 0 1 1 10 3a9 9 0 0 0 11 11Z"/>
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></g>
+    </svg>
+  </button>
+</header>
+<main id="journal">
+  <a href="2027.html" class="feature">
+  <div>
+    <div class="info"><time datetime="2027-01-01">1ᵉʳ janvier 2027</time><span>Nouvel An</span><span>4 min</span></div>
+    <h1>2027</h1>
+    <p class="subtitle">Une année de cassure</p>
+    <p class="excerpt">En relisant mes billets de début d&#x27;année, un mot m&#x27;a sauté aux yeux : continuité.</p>
+    <span class="read">Lire le billet <span aria-hidden="true">⟶</span></span>
+  </div>
+  <img class="engraving" alt="" src="assets/gravures/tellurium.svg">
+</a>
+  <div class="columns">
+    <section id="billets">
+      <div class="section-title">
+        <h2>Au fil des <em>ans</em></h2>
+        <div role="group" aria-label="Filtrer les billets" class="filters" hidden>
+          <button type="button" aria-pressed="true" data-choice="tous">Tous</button>
+          <button type="button" data-choice="janvier" aria-pressed="false">Nouvel An</button><button type="button" data-choice="octobre" aria-pressed="false">Anniversaires</button><button type="button" data-choice="autres" aria-pressed="false">Autres billets</button>
         </div>
-
-        <script>
-            (function () {
-                var btn = document.querySelector(".theme-toggle");
-                if (!btn) return;
-                var apply = function (t) {
-                    document.documentElement.setAttribute("data-theme", t);
-                    btn.textContent = t === "light" ? "☾" : "☀";
-                };
-                apply(
-                    document.documentElement.getAttribute("data-theme") ||
-                        "dark"
-                );
-                btn.addEventListener("click", function () {
-                    var cur =
-                        document.documentElement.getAttribute("data-theme") ||
-                        "dark";
-                    var nxt = cur === "light" ? "dark" : "light";
-                    apply(nxt);
-                    try {
-                        localStorage.setItem("theme", nxt);
-                    } catch (e) {}
-                });
-            })();
-        </script>
-    </body>
+      </div>
+      <ul class="entries">
+        <li data-series="janvier" hidden>
+  <a class="entry" href="2027.html">
+    <time datetime="2027-01-01">1ᵉʳ janvier 2027</time>
+    <img class="engraving" alt="" src="assets/gravures/tellurium.svg">
+    <div><h3>2027</h3><p>Une année de cassure</p></div>
+    <span class="duration">4 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="44.html">
+    <time datetime="2026-10-02">2 octobre 2026</time>
+    <img class="engraving" alt="" src="assets/gravures/ecran.svg">
+    <div><h3>44</h3><p>30 ans plus tard…</p></div>
+    <span class="duration">5 min</span>
+  </a>
+</li>
+<li data-series="janvier">
+  <a class="entry" href="2026.html">
+    <time datetime="2026-01-01">1ᵉʳ janvier 2026</time>
+    <img class="engraving" alt="" src="assets/gravures/calendrier.svg">
+    <div><h3>2026</h3><p>Une année de continuité</p></div>
+    <span class="duration">2 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="43.html">
+    <time datetime="2025-10-02">2 octobre 2025</time>
+    <img class="engraving" alt="" src="assets/gravures/disque.svg">
+    <div><h3>43</h3><p>One more time…</p></div>
+    <span class="duration">2 min</span>
+  </a>
+</li>
+<li data-series="autres">
+  <a class="entry" href="Thierry.html">
+    <time datetime="2025-07-14">14 juillet 2025</time>
+    <img class="engraving" alt="" src="assets/gravures/television.svg">
+    <div><h3>Thierry</h3><p>Thierry Ardisson est mort. Tout le monde en parle. Et vous ?</p></div>
+    <span class="duration">2 min</span>
+  </a>
+</li>
+<li data-series="janvier">
+  <a class="entry" href="2025.html">
+    <time datetime="2025-01-01">1ᵉʳ janvier 2025</time>
+    <img class="engraving" alt="" src="assets/gravures/saturne.svg">
+    <div><h3>2025</h3><p>Toujours pas d&#x27;AGI?</p></div>
+    <span class="duration">6 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="42.html">
+    <time datetime="2024-10-02">2 octobre 2024</time>
+    <img class="engraving" alt="" src="assets/gravures/livres.svg">
+    <div><h3>42</h3><p>The answer to life, the universe, and everything</p></div>
+    <span class="duration">2 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="42-ia.html">
+    <time datetime="2024-10-02">2 octobre 2024</time>
+    <img class="engraving" alt="" src="assets/gravures/stylo.svg">
+    <div><h3>42 ans : La réponse à tout ?</h3><p>42, par l&#x27;IA</p></div>
+    <span class="duration">2 min</span>
+  </a>
+</li>
+<li data-series="janvier">
+  <a class="entry" href="2024.html">
+    <time datetime="2024-01-01">1ᵉʳ janvier 2024</time>
+    <img class="engraving" alt="" src="assets/gravures/lettre.svg">
+    <div><h3>2024</h3><p>New card. What do you think?</p></div>
+    <span class="duration">3 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="on-my-way-to-42.html">
+    <time datetime="2023-10-02">2 octobre 2023</time>
+    <img class="engraving" alt="" src="assets/gravures/boussole.svg">
+    <div><h3>On my way to 42</h3><p>Dernière ligne droite</p></div>
+    <span class="duration">6 min</span>
+  </a>
+</li>
+<li data-series="janvier">
+  <a class="entry" href="2023.html">
+    <time datetime="2023-01-01">1ᵉʳ janvier 2023</time>
+    <img class="engraving" alt="" src="assets/gravures/soleil.svg">
+    <div><h3>2023</h3><p>Après le changement, le bilan</p></div>
+    <span class="duration">5 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="40.html">
+    <time datetime="2022-10-02">2 octobre 2022</time>
+    <img class="engraving" alt="" src="assets/gravures/montre.svg">
+    <div><h3>40 ans, toujours vivant !</h3><p>Chronique d&#x27;un homme de 40 ans</p></div>
+    <span class="duration">5 min</span>
+  </a>
+</li>
+<li data-series="autres">
+  <a class="entry" href="une-nouvelle-aventure.html">
+    <time datetime="2022-03-01">1ᵉʳ mars 2022</time>
+    <img class="engraving" alt="" src="assets/gravures/nuage.svg">
+    <div><h3>Une nouvelle aventure</h3><p>La tête dans les nuages</p></div>
+    <span class="duration">6 min</span>
+  </a>
+</li>
+<li data-series="autres">
+  <a class="entry" href="une-page-se-tourne.html">
+    <time datetime="2022-01-01">1ᵉʳ janvier 2022</time>
+    <img class="engraving" alt="" src="assets/gravures/journal.svg">
+    <div><h3>Une page se tourne</h3><p>Le début du reste de ma vie</p></div>
+    <span class="duration">6 min</span>
+  </a>
+</li>
+<li data-series="octobre">
+  <a class="entry" href="39.html">
+    <time datetime="2021-10-02">2 octobre 2021</time>
+    <img class="engraving" alt="" src="assets/gravures/sablier.svg">
+    <div><h3>Et s&#x27;il ne me restait qu&#x27;un an à vivre ?</h3><p>Chronique d&#x27;un homme de 39 ans</p></div>
+    <span class="duration">15 min</span>
+  </a>
+</li>
+      </ul>
+    </section>
+    <aside id="a-propos">
+      <h2>À propos</h2>
+      <img class="engraving" src="assets/gravures/plume.svg" alt="">
+      <p>David Legrand, <em>VP of AI</em> chez <a href="https://www.clever.cloud/">Clever Cloud</a>.</p>
+      <p>Infrastructure, cloud et open source sur <a href="https://labs.davlgd.com/" hreflang="en">Labs</a>, mon blog technique en anglais.</p>
+      <nav aria-label="Mes profils">
+        <a href="https://github.com/davlgd">GitHub</a>
+        <a href="https://framagit.org/davlgd/">GitLab</a>
+        <a href="https://bsky.app/profile/davlgd.fr">Bluesky</a>
+        <a href="https://www.linkedin.com/in/davlgd/">LinkedIn</a>
+        <a href="https://x.com/davlgd">X</a>
+      </nav>
+    </aside>
+  </div>
+</main>
+<footer>
+  <a class="signature" href="index.html">davlgd<span>.</span></a>
+  <a href="https://labs.davlgd.com/">Labs</a>
+  <a href="#">Haut de page ↑</a>
+</footer>
+</body>
 </html>

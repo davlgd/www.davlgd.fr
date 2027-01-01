@@ -1,10 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr" data-theme="dark">
-
-<head>
-	<title>Une page se tourne</title>
+    <head>
+        <title>Une page se tourne</title>
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta name="theme-color" content="#0a0e12">
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<meta name="keywords" content="Next INpact, Démission, Changement, Vie, Journalisme">
 	<meta name="description" content="Le début du reste de ma vie">
@@ -12,13 +10,13 @@
 	<meta name="twitter:site" content="@davlgd">
 	<meta name="twitter:title" content="Une page se tourne">
 	<meta name="twitter:description" content="Le début du reste de ma vie">
-	<meta name="og:locale" content="fr">
-	<meta name="og:type" content="article">
-	<meta name="article:author" content="davlgd">
-	<meta name="og:title" content="Une page se tourne">
-	<meta name="og:description" content="Le début du reste de ma vie">
-	<meta name="og:url" content="https://www.davlgd.fr/une-page-se-tourne.html">
-	<meta name="og:updated_time" content="1641040620">
+	<meta property="og:locale" content="fr">
+	<meta property="og:type" content="article">
+	<meta property="article:author" content="davlgd">
+	<meta property="og:title" content="Une page se tourne">
+	<meta property="og:description" content="Le début du reste de ma vie">
+	<meta property="og:url" content="https://www.davlgd.fr/une-page-se-tourne.html">
+	<meta property="og:updated_time" content="1641040620">
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
@@ -32,36 +30,68 @@
 			"url": "https://x.com/davlgd"
 		}]
 	}
-	</script><meta property="og:image" content="https://www.davlgd.fr/assets/images/davlgd.jpg">
+	</script>
+  <meta property="og:image" content="https://www.davlgd.fr/assets/images/davlgd.jpg">
     <meta property="og:image:width" content="1916">
     <meta property="og:image:height" content="821">
     <meta name="twitter:image" content="https://www.davlgd.fr/assets/images/davlgd.jpg">
-            <link rel="stylesheet" href="assets/fonts/fonts.css">
+<!-- journal -->
+        <link rel="canonical" href="https://www.davlgd.fr/une-page-se-tourne.html">
+        <meta name="theme-color" content="#141e25">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="assets/d.svg">
+        <script>
+            try {
+                const saved = localStorage.getItem('theme');
+                const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+                document.querySelector('meta[name=theme-color]').content = dark ? '#141e25' : '#f4f6f3';
+            } catch {}
+        </script>
+        <link rel="stylesheet" href="assets/fonts/fonts.css">
         <link rel="stylesheet" href="assets/style.css">
-        <script>(function(){try{var t=localStorage.getItem("theme")||"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+        <script defer src="assets/journal.js"></script>
     </head>
-
 <body>
-        <header class="topbar">
-            <a class="brand" href="index.html">
-                <span class="glyph">d</span>
-                <span>davlgd</span>
-                <span class="path"><span class="sep">~/</span>billets<span class="sep">/</span>une-page-se-tourne.md</span>
-                <span class="cursor"></span>
-            </a>
-            <button class="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
-        </header>
-        <main class="article">
-            <h1>Une page se tourne</h1>
-                            
-                            <p>Le Nouvel An est connu pour être une période où l&#39;on prend de "bonnes résolutions". Pour ma part, j&#39;ai
+<a class="skip" href="#journal">Aller au contenu</a>
+<div class="progress"></div>
+<header>
+  <a class="signature" href="index.html">David Legrand<span>.</span></a>
+  <span class="label">Journal personnel</span>
+  <nav aria-label="Navigation principale">
+    <a href="index.html#billets">Billets</a>
+    <a href="index.html#a-propos">À propos</a>
+    <a href="https://labs.davlgd.com/" hreflang="en">Labs</a>
+  </nav>
+  <button class="toggle" type="button" aria-label="Mode sombre" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path class="moon" d="M21 14A9 9 0 1 1 10 3a9 9 0 0 0 11 11Z"/>
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></g>
+    </svg>
+  </button>
+</header>
+<main id="journal">
+<article>
+  <div class="opening">
+    <div>
+      <div class="info"><time datetime="2022-01-01">1ᵉʳ janvier 2022</time><span>Autres billets</span><span>6 min</span></div>
+      <h1 class="long">Une page se tourne</h1>
+      <p class="subtitle">Le début du reste de ma vie</p>
+    </div>
+    <img class="engraving" alt="" src="assets/gravures/journal.svg">
+  </div>
+  <div class="reading">
+    <aside><div class="rail"><nav class="contents" aria-label="Sommaire"><h2>Sommaire</h2><a href="#changer-de-cap"><span>01</span>Changer de cap</a><a href="#lamour-de-mes-proches-et-de-la-tech"><span>02</span>L&#x27;amour de mes proches et de la Tech</a><a href="#savoir-laisser-la-place"><span>03</span>Savoir laisser la place</a><a href="#ouvrir-ses-chakras"><span>04</span>Ouvrir ses chakras</a></nav><a class="source" href="une-page-se-tourne.html.md">Version Markdown</a></div></aside>
+    <div class="prose">
+<!-- texte -->
+<p>Le Nouvel An est connu pour être une période où l&#39;on prend de "bonnes résolutions". Pour ma part, j&#39;ai
 		décidé de changer de vie ou tout du moins de rythme de vie. Depuis ce samedi 1er janvier 2022, je ne suis plus
 		directeur de la rédaction de Next INpact. </p>
 	<p>Une décision prise fin novembre et annoncée à l&#39;équipe depuis. En accord avec Christophe (Neau, fondateur et
 		actionnaire principal de l&#39;entreprise), je reste néanmoins pigiste, afin de continuer à exercer ma passion :
 		décortiquer les nouvelles technologies. J&#39;aiderai également ici ou là pour la continuité de certains
 		projets.</p>
-	<h2 id="changer-de-cap"><a class="header-link" href="#changer-de-cap"></a>Changer de cap</h1>
+	<h2 id="changer-de-cap"><a class="header-link" href="#changer-de-cap"></a>Changer de cap</h2>
 		<p>N&#39;allez pas chercher de sens caché à cette décision, elle est strictement personnelle. J&#39;ai commencé
 			à écrire pour vulgariser la "Tech" lorsque j&#39;avais 17 ans, j&#39;en ai désormais 39. J&#39;ai consacré
 			près de 20 ans de ma vie au journalisme et à notre communauté. Cela m&#39;a beaucoup apporté mais aussi
@@ -87,7 +117,7 @@
 			enracinement local, à mon petit village de campagne, à son "calme", au temps passé dans mon jardin, à mes
 			voisins sympas qui ne comprennent pas toujours ce que je fais dans la vie.</p>
 		<h2 id="lamour-de-mes-proches-et-de-la-tech"><a class="header-link"
-				href="#lamour-de-mes-proches-et-de-la-tech"></a>L&#39;amour de mes proches et de la Tech</h1>
+				href="#lamour-de-mes-proches-et-de-la-tech"></a>L&#39;amour de mes proches et de la Tech</h2>
 			<p>C&#39;est d&#39;ailleurs la première conclusion issue de ma réflexion : ma vie actuelle me laisse trop
 				peu de temps pour profiter de tout cela, et de ma famille.</p>
 			<p>Sur le pont dès 4h à 6h et parfois jusqu&#39;assez tard dans la journée, je passe mon temps à refuser les
@@ -108,7 +138,7 @@
 				particulier, sans interruption et sans avoir à gérer "le quotidien". Cela m&#39;est actuellement
 				impossible.</p>
 			<h2 id="savoir-laisser-la-place"><a class="header-link" href="#savoir-laisser-la-place"></a>Savoir laisser
-				la place</h1>
+				la place</h2>
 				<p>Puis j&#39;ai toujours été persuadé qu&#39;il faut savoir se remettre en question, ne pas
 					s&#39;habituer au confort d&#39;une situation, repartir sur une page blanche. </p>
 				<p>Et qu&#39;un média doit savoir vivre avec son temps, son époque. J&#39;ai été en position de faire de
@@ -126,7 +156,7 @@
 						href="https://github.com/sponsors/davlgd">développer certaines de mes applications</a> et à
 					m&#39;impliquer dans d&#39;autres projets.</p>
 				<h2 id="ouvrir-ses-chakras"><a class="header-link" href="#ouvrir-ses-chakras"></a>Ouvrir ses chakras
-					</h1>
+					</h2>
 					<p>Ce dernier point a d&#39;ailleurs été l&#39;un des principaux à jouer en faveur de ma décision.
 						Ma position de directeur d&#39;une rédaction m&#39;empêchait régulièrement de participer à des
 						initiatives tierces que nous pouvions avoir à traiter comme des sujets d&#39;actualité.</p>
@@ -145,9 +175,33 @@
 						part de vos idées, de votre réaction ou de vos propositions, vous pouvez me joindre <a
 							href="https://x.com/davlgd">via Twitter</a> ou par e-mail : <a
 							href="mailto:david@lgrd.me">david@lgrd.me</a></p>
-        </main>
-        <footer class="blog-footer"><a href="index.html">Retour à l'accueil</a></footer>
-        <script>(function(){var b=document.querySelector(".theme-toggle");if(!b)return;var a=function(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="light"?"☾":"☀";};a(document.documentElement.getAttribute("data-theme")||"dark");b.addEventListener("click",function(){var c=document.documentElement.getAttribute("data-theme")||"dark";var n=c==="light"?"dark":"light";a(n);try{localStorage.setItem("theme",n);}catch(e){}});})();</script>
-    </body>
-
+<!-- /texte -->
+    </div>
+  </div>
+</article>
+<section class="related">
+  <div class="section-title"><h2>Autres billets</h2><a href="index.html#billets">Tous les billets →</a></div>
+  <ul><li data-series="autres">
+  <a class="entry" href="une-nouvelle-aventure.html">
+    <time datetime="2022-03-01">1ᵉʳ mars 2022</time>
+    <img class="engraving" alt="" src="assets/gravures/nuage.svg">
+    <div><h3>Une nouvelle aventure</h3><p>La tête dans les nuages</p></div>
+    <span class="duration">6 min</span>
+  </a>
+</li><li data-series="autres">
+  <a class="entry" href="Thierry.html">
+    <time datetime="2025-07-14">14 juillet 2025</time>
+    <img class="engraving" alt="" src="assets/gravures/television.svg">
+    <div><h3>Thierry</h3><p>Thierry Ardisson est mort. Tout le monde en parle. Et vous ?</p></div>
+    <span class="duration">2 min</span>
+  </a>
+</li></ul>
+</section>
+</main>
+<footer>
+  <a class="signature" href="index.html">davlgd<span>.</span></a>
+  <a href="https://labs.davlgd.com/">Labs</a>
+  <a href="#">Haut de page ↑</a>
+</footer>
+</body>
 </html>

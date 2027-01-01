@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h" patternUnits="userSpaceOnUse" patternTransform="rotate(36)" width="3.3" height="6">
+<path d="M1 0V6" stroke="#192f3b" stroke-width="1"/>
+</pattern>
+<pattern id="s" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)" width="3.6" height="6">
+<path d="M1 0V6" stroke="#192f3b" stroke-width="0.8"/>
+</pattern>
+</defs>
+<path d="M25 72C-4 60 17 28 41 36C44 2 96 4 103 34C122 23 139 39 134 51C158 55 146 77 132 77H27Z" fill="#abc9d0" stroke="#192f3b" stroke-width="2.5" />
+<path d="M23 70Q44 41 69 57C80 32 112 39 116 62Q132 52 141 69L130 77H27Z" fill="url(#h)" stroke="#192f3b" stroke-width="1.6" />
+<path d="M8 85H120M50 93H129M28 99H63" fill="url(#s)" stroke="#192f3b" stroke-width="2.5" />
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+</defs>
+<g transform="rotate(-6 80 55)">
+<rect x="31" y="21" width="104" height="75" rx="4" fill="#6994a6" stroke="#192f3b" stroke-width="2"/>
+<rect x="25" y="16" width="104" height="75" rx="4" fill="#f7f4e7" stroke="#192f3b" stroke-width="2.4"/>
+<rect x="25" y="16" width="104" height="20" rx="3" fill="#abc9d0" stroke="#192f3b" stroke-width="1.8"/>
+<path d="M25 38L128 38" fill="none" stroke="#192f3b" stroke-width="1.5" />
+<rect x="37" y="10" width="6" height="16" rx="2" fill="#192f3b" stroke="#192f3b" stroke-width="1.8"/>
+<rect x="53" y="10" width="6" height="16" rx="2" fill="#192f3b" stroke="#192f3b" stroke-width="1.8"/>
+<rect x="69" y="10" width="6" height="16" rx="2" fill="#192f3b" stroke="#192f3b" stroke-width="1.8"/>
+<rect x="85" y="10" width="6" height="16" rx="2" fill="#192f3b" stroke="#192f3b" stroke-width="1.8"/>
+<rect x="101" y="10" width="6" height="16" rx="2" fill="#192f3b" stroke="#192f3b" stroke-width="1.8"/>
+<rect x="117" y="10" width="6" height="16" rx="2" fill="#192f3b" stroke="#192f3b" stroke-width="1.8"/>
+<text x="77" y="77" font-family="Georgia,serif" text-anchor="middle" font-size="38" font-weight="bold" fill="#192f3b">01</text>
+</g>
+</svg>

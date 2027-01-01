@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h" patternUnits="userSpaceOnUse" patternTransform="rotate(36)" width="3.3" height="6">
+<path d="M1 0V6" stroke="#192f3b" stroke-width="1"/>
+</pattern>
+</defs>
+<g transform="translate(0 20)">
+<g transform="translate(6 -27)">
+<g transform="rotate(5 80 54)">
+<path d="M14 54L50 21L142 31L107 69Z" fill="#abc9d0" stroke="#192f3b" stroke-width="1.6" />
+<path d="M14 54V76L107 91L142 54V31L107 68Z" fill="#f7f4e7" stroke="#192f3b" stroke-width="2.4" />
+<path d="M15 58L107 73V87L14 72Z" fill="url(#h)" stroke="#192f3b" stroke-width="1.6" />
+<path d="M107 67V91L142 54V31Z" fill="#6994a6" stroke="#192f3b" stroke-width="1.6" />
+<path d="M111 77L138 48" fill="none" stroke="#f7f4e7" stroke-width="3" />
+<path d="M22 62L99 74" fill="none" stroke="#192f3b" stroke-width="1.5" />
+<path d="M22 66L99 78" fill="none" stroke="#192f3b" stroke-width="1.5" />
+</g>
+</g>
+<g transform="translate(0 0)">
+<g transform="rotate(-6 80 54)">
+<path d="M14 54L50 21L142 31L107 69Z" fill="#abc9d0" stroke="#192f3b" stroke-width="1.6" />
+<path d="M14 54V76L107 91L142 54V31L107 68Z" fill="#f7f4e7" stroke="#192f3b" stroke-width="2.4" />
+<path d="M15 58L107 73V87L14 72Z" fill="url(#h)" stroke="#192f3b" stroke-width="1.6" />
+<path d="M107 67V91L142 54V31Z" fill="#6994a6" stroke="#192f3b" stroke-width="1.6" />
+<path d="M111 77L138 48" fill="none" stroke="#f7f4e7" stroke-width="3" />
+<path d="M22 62L99 74" fill="none" stroke="#192f3b" stroke-width="1.5" />
+<path d="M22 66L99 78" fill="none" stroke="#192f3b" stroke-width="1.5" />
+</g>
+</g>
+</g>
+</svg>

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fr" data-theme="dark">
     <head>
+        <!-- metadata -->
         <meta charset="UTF-8" />
         <title>David Legrand - davlgd.fr</title>
         <meta
@@ -14,8 +15,6 @@
         <meta name="author" content="David Legrand" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content="index, follow" />
-        <meta name="theme-color" content="#0a0e12" />
-        <link rel="canonical" href="https://www.davlgd.fr/" />
 
         <!-- Open Graph -->
         <meta property="og:url" content="https://www.davlgd.fr/" />
@@ -29,11 +28,11 @@
         />
         <meta
             property="og:image"
-            content="https://www.davlgd.fr/assets/images/davlgd.jpg"
+            content="https://www.davlgd.fr/assets/images/journal-home.png"
         />
-        <meta property="og:image:width" content="1916" />
-        <meta property="og:image:height" content="821" />
-        <meta property="og:image:alt" content="davlgd.fr" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="David Legrand, journal personnel" />
 
         <!-- Twitter Card -->
         <meta name="twitter:card" content="summary_large_image" />
@@ -46,7 +45,7 @@
         />
         <meta
             name="twitter:image"
-            content="https://www.davlgd.fr/assets/images/davlgd.jpg"
+            content="https://www.davlgd.fr/assets/images/journal-home.png"
         />
 
         <!-- JSON-LD Schema -->
@@ -72,159 +71,75 @@
                 ]
             }
         </script>
-
-        <link rel="stylesheet" href="assets/fonts/fonts.css" />
-        <link rel="stylesheet" href="assets/fontawesome/css/all.min.css" />
-        <link rel="stylesheet" href="assets/style.css" />
+<!-- journal -->
+        <!-- canonical -->
+        <meta name="theme-color" content="#141e25">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="assets/d.svg">
         <script>
-            (function () {
-                try {
-                    var t = localStorage.getItem("theme") || "dark";
-                    document.documentElement.setAttribute("data-theme", t);
-                } catch (e) {}
-            })();
+            try {
+                const saved = localStorage.getItem('theme');
+                const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+                document.querySelector('meta[name=theme-color]').content = dark ? '#141e25' : '#f4f6f3';
+            } catch {}
         </script>
+        <link rel="stylesheet" href="assets/fonts/fonts.css">
+        <link rel="stylesheet" href="assets/style.css">
+        <script defer src="assets/journal.js"></script>
     </head>
-
-    <body>
-        <header class="topbar">
-            <a class="brand" href="/">
-                <span class="glyph">d</span>
-                <span>davlgd</span>
-                <span class="path">
-                    <span class="sep">~/</span>home
-                </span>
-                <span class="cursor"></span>
-            </a>
-            <button
-                class="theme-toggle"
-                type="button"
-                aria-label="Toggle theme"
-            >
-                ☀
-            </button>
-        </header>
-
-        <div class="page">
-            <header class="header">
-                <div class="greet">$ whoami</div>
-                <h1 class="site-title">
-                    David <span class="glow">Legrand</span>
-                </h1>
-                <p class="site-tagline">
-                    VP of AI @
-                    <a
-                        href="https://www.clever.cloud"
-                        target="_blank"
-                        rel="noopener"
-                        >Clever Cloud</a
-                    >
-                </p>
-                <p class="site-description">
-                    Infrastructure, cloud et open source
-                </p>
-            </header>
-
-            <nav class="links-section">
-                <a
-                    href="https://github.com/davlgd"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-github"></em
-                    ></span>
-                    <span class="link-title">GitHub</span>
-                </a>
-                <a
-                    href="https://framagit.org/davlgd/"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-gitlab"></em
-                    ></span>
-                    <span class="link-title">GitLab</span>
-                </a>
-                <a
-                    href="https://labs.davlgd.com"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-solid fa-flask"></em
-                    ></span>
-                    <span class="link-title">Tech Blog</span>
-                </a>
-                <a
-                    href="https://bsky.app/profile/davlgd.fr"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-bluesky"></em
-                    ></span>
-                    <span class="link-title">Bluesky</span>
-                </a>
-                <a
-                    href="https://www.linkedin.com/in/davlgd/"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-linkedin"></em
-                    ></span>
-                    <span class="link-title">LinkedIn</span>
-                </a>
-                <a
-                    href="https://x.com/davlgd"
-                    target="_blank"
-                    rel="noopener"
-                    class="link-card"
-                >
-                    <span class="link-icon"
-                        ><em class="fa-brands fa-x-twitter"></em
-                    ></span>
-                    <span class="link-title">ex-Twitter</span>
-                </a>
-            </nav>
-
-            <section class="posts">
-                <h2 class="section-title">ls billets/</h2>
-                <ul class="posts-list">
-                    <!-- POSTS_PLACEHOLDER -->
-                </ul>
-            </section>
+<body>
+<a class="skip" href="#journal">Aller au contenu</a>
+<div class="progress"></div>
+<header>
+  <a class="signature" href="index.html">David Legrand<span>.</span></a>
+  <span class="label">Journal personnel</span>
+  <nav aria-label="Navigation principale">
+    <a href="#billets">Billets</a>
+    <a href="#a-propos">À propos</a>
+    <a href="https://labs.davlgd.com/" hreflang="en">Labs</a>
+  </nav>
+  <button class="toggle" type="button" aria-label="Mode sombre" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path class="moon" d="M21 14A9 9 0 1 1 10 3a9 9 0 0 0 11 11Z"/>
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></g>
+    </svg>
+  </button>
+</header>
+<main id="journal">
+  <!-- feature -->
+  <div class="columns">
+    <section id="billets">
+      <div class="section-title">
+        <h2>Au fil des <em>ans</em></h2>
+        <div role="group" aria-label="Filtrer les billets" class="filters" hidden>
+          <button type="button" aria-pressed="true" data-choice="tous">Tous</button>
+          <!-- filters -->
         </div>
-
-        <script>
-            (function () {
-                var btn = document.querySelector(".theme-toggle");
-                if (!btn) return;
-                var apply = function (t) {
-                    document.documentElement.setAttribute("data-theme", t);
-                    btn.textContent = t === "light" ? "☾" : "☀";
-                };
-                apply(
-                    document.documentElement.getAttribute("data-theme") ||
-                        "dark"
-                );
-                btn.addEventListener("click", function () {
-                    var cur =
-                        document.documentElement.getAttribute("data-theme") ||
-                        "dark";
-                    var nxt = cur === "light" ? "dark" : "light";
-                    apply(nxt);
-                    try {
-                        localStorage.setItem("theme", nxt);
-                    } catch (e) {}
-                });
-            })();
-        </script>
-    </body>
+      </div>
+      <ul class="entries">
+        <!-- posts -->
+      </ul>
+    </section>
+    <aside id="a-propos">
+      <h2>À propos</h2>
+      <img class="engraving" src="assets/gravures/plume.svg" alt="">
+      <p>David Legrand, <em>VP of AI</em> chez <a href="https://www.clever.cloud/">Clever Cloud</a>.</p>
+      <p>Infrastructure, cloud et open source sur <a href="https://labs.davlgd.com/" hreflang="en">Labs</a>, mon blog technique en anglais.</p>
+      <nav aria-label="Mes profils">
+        <a href="https://github.com/davlgd">GitHub</a>
+        <a href="https://framagit.org/davlgd/">GitLab</a>
+        <a href="https://bsky.app/profile/davlgd.fr">Bluesky</a>
+        <a href="https://www.linkedin.com/in/davlgd/">LinkedIn</a>
+        <a href="https://x.com/davlgd">X</a>
+      </nav>
+    </aside>
+  </div>
+</main>
+<footer>
+  <a class="signature" href="index.html">davlgd<span>.</span></a>
+  <a href="https://labs.davlgd.com/">Labs</a>
+  <a href="#">Haut de page ↑</a>
+</footer>
+</body>
 </html>
