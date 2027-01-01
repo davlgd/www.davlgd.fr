@@ -2,10 +2,12 @@
 from datetime import date
 from html import escape, unescape
 from pathlib import Path
+import json
 import math
 import re
 
 SRC = Path(__file__).resolve().parents[1] / "src"
+BASE = "https://www.davlgd.fr/"
 MONTHS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 SERIES = {"janvier": "Nouvel An", "octobre": "Anniversaires", "autres": "Autres billets"}
 ART = {
@@ -47,6 +49,8 @@ class Post:
         self.title = plain(re.search(r"<title>(.*?)</title>", head, re.S)[1])
         self.subtitle = unescape(re.search(r'name="description"\s+content="(.*?)"', head, re.S)[1])
         self.date = date.fromisoformat(re.search(r'"datePublished":\s*"([^T"]+)', head)[1])
+        self.markdown = path.with_suffix(".html.md")
+        self.metadata = self.article_schema()
         self.series = ("janvier" if re.fullmatch(r"\d{4}", path.stem) else
                        "octobre" if (self.date.month, self.date.day) == (10, 2) else "autres")
         self.title_class = ' class="long"' if len(self.title) > 4 else ""
@@ -69,6 +73,28 @@ class Post:
 
         self.text = re.sub(r'<h2(?: id="([^"]+)")?>(.*?)</h2>', section, text, flags=re.S)
         self.minutes = max(1, math.ceil(len(plain(text).split()) / 220))
+
+    def article_schema(self):
+        pattern = r'(<script type="application/ld\+json">)(.*?)(</script>)'
+
+        def update(match):
+            article = json.loads(match[2])
+            if article.get("@type") not in {"NewsArticle", "Article", "BlogPosting"}:
+                return match[0]
+            article.update({
+                "@type": "BlogPosting", "inLanguage": "fr",
+                "mainEntityOfPage": BASE + self.path.name,
+                "headline": self.title, "description": self.subtitle,
+                "author": {"@type": "Person", "name": "David Legrand",
+                           "alternateName": "davlgd", "url": BASE},
+            })
+            image = re.search(r'property="og:image"\s+content="([^"]+)"', self.metadata)
+            if image:
+                article["image"] = unescape(image[1])
+            data = json.dumps(article, ensure_ascii=False, indent=2).replace("<", r"\u003c")
+            return match[1] + "\n" + data + "\n  " + match[3]
+
+        return re.sub(pattern, update, self.metadata, flags=re.S)
 
     def when(self):
         day = "1ᵉʳ" if self.date.day == 1 else self.date.day
@@ -112,7 +138,7 @@ class Post:
             entries = ''.join(f'<a href="#{ref}"><span>{i:02}</span>{escape(title)}</a>'
                               for i, (ref, title) in enumerate(self.toc, 1))
             side = f'<nav class="contents" aria-label="Sommaire"><h2>Sommaire</h2>{entries}</nav>'
-        if (SRC / (self.path.name + '.md')).is_file():
+        if self.markdown.is_file():
             side += f'<a class="source" href="{self.url}.md">Version Markdown</a>'
         group = [p for p in posts if p.series == self.series]
         position = group.index(self)
@@ -162,13 +188,28 @@ def build():
             .replace("<!-- posts -->", "\n".join(p.row(i == 0) for i, p in enumerate(posts))))
     home = home.replace("<!-- canonical -->", '<link rel="canonical" href="https://www.davlgd.fr/">')
     output = {SRC / "index.html": home}
+    links = [
+        "# Blog de David Legrand (davlgd)", "",
+        "> Journal personnel en français. David Legrand, VP of AI chez Clever Cloud, "
+        "y publie ses billets de début d’année, d’anniversaire et ses réflexions.", "",
+        "## Billets de blog", "",
+    ]
     for post in posts:
         before = template.split('<!-- metadata -->', 1)[0]
         after = template.split('<!-- journal -->', 1)[1]
         shell = before + post.metadata + '\n<!-- journal -->' + after
-        shell = shell.replace("<!-- canonical -->", f'<link rel="canonical" href="https://www.davlgd.fr/{post.url}">')
+        discovery = f'<link rel="canonical" href="{BASE}{post.url}">'
+        target = post.path.name
+        if post.markdown.is_file():
+            target = post.markdown.name
+            discovery += f'\n        <link rel="alternate" type="text/markdown" href="{post.url}.md">'
+        links.append(f"- [{post.title}]({BASE}{target}): {post.date.isoformat()} · {post.subtitle}")
+        shell = shell.replace("<!-- canonical -->", discovery)
         shell = shell.replace('href="#billets"', 'href="index.html#billets"').replace('href="#a-propos"', 'href="index.html#a-propos"')
         output[post.path] = shell.split('<main id="journal">', 1)[0] + post.render(posts) + shell.split('</main>', 1)[1]
+    links.extend(["", "## Optional", "",
+                  "- [Labs](https://labs.davlgd.com/llms.txt): Mon blog technique en anglais."])
+    output[SRC / "llms.txt"] = "\n".join(links) + "\n"
     for path, content in output.items():
         save(path, content)
     print(f"Journal · {len(posts)} billets")

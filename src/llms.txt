@@ -1,21 +1,25 @@
 # Blog de David Legrand (davlgd)
 
-> Blog personnel de David Legrand, VP of AI @ Clever Cloud. Passionné de nouvelles technologies, de partage et de systèmes distribués depuis 1982.
+> Journal personnel en français. David Legrand, VP of AI chez Clever Cloud, y publie ses billets de début d’année, d’anniversaire et ses réflexions.
 
 ## Billets de blog
 
-- [2027](https://www.davlgd.fr/2027.html.md)
-- [44](https://www.davlgd.fr/44.html.md)
-- [2026](https://www.davlgd.fr/2026.html.md)
-- [43](https://www.davlgd.fr/43.html.md)
-- [Thierry](https://www.davlgd.fr/Thierry.html.md)
-- [2025](https://www.davlgd.fr/2025.html.md)
-- [42](https://www.davlgd.fr/42.html.md)
-- [42 ans : La réponse à tout ?](https://www.davlgd.fr/42-ia.html.md)
-- [2024](https://www.davlgd.fr/2024.html.md)
-- [On my way to 42](https://www.davlgd.fr/on-my-way-to-42.html.md)
-- [2023](https://www.davlgd.fr/2023.html.md)
-- [40 ans, toujours vivant !](https://www.davlgd.fr/40.html.md)
-- [Une nouvelle aventure](https://www.davlgd.fr/une-nouvelle-aventure.html.md)
-- [Une page se tourne](https://www.davlgd.fr/une-page-se-tourne.html.md)
-- [Et s'il ne me restait qu'un an à vivre ?](https://www.davlgd.fr/39.html.md)
+- [2027](https://www.davlgd.fr/2027.html.md): 2027-01-01 · Une année de cassure
+- [44](https://www.davlgd.fr/44.html.md): 2026-10-02 · 30 ans plus tard…
+- [2026](https://www.davlgd.fr/2026.html.md): 2026-01-01 · Une année de continuité
+- [43](https://www.davlgd.fr/43.html.md): 2025-10-02 · One more time…
+- [Thierry](https://www.davlgd.fr/Thierry.html.md): 2025-07-14 · Thierry Ardisson est mort. Tout le monde en parle. Et vous ?
+- [2025](https://www.davlgd.fr/2025.html.md): 2025-01-01 · Toujours pas d'AGI?
+- [42](https://www.davlgd.fr/42.html.md): 2024-10-02 · The answer to life, the universe, and everything
+- [42 ans : La réponse à tout ?](https://www.davlgd.fr/42-ia.html.md): 2024-10-02 · 42, par l'IA
+- [2024](https://www.davlgd.fr/2024.html.md): 2024-01-01 · New card. What do you think?
+- [On my way to 42](https://www.davlgd.fr/on-my-way-to-42.html.md): 2023-10-02 · Dernière ligne droite
+- [2023](https://www.davlgd.fr/2023.html.md): 2023-01-01 · Après le changement, le bilan
+- [40 ans, toujours vivant !](https://www.davlgd.fr/40.html.md): 2022-10-02 · Chronique d'un homme de 40 ans
+- [Une nouvelle aventure](https://www.davlgd.fr/une-nouvelle-aventure.html.md): 2022-03-01 · La tête dans les nuages
+- [Une page se tourne](https://www.davlgd.fr/une-page-se-tourne.html.md): 2022-01-01 · Le début du reste de ma vie
+- [Et s'il ne me restait qu'un an à vivre ?](https://www.davlgd.fr/39.html.md): 2021-10-02 · Chronique d'un homme de 39 ans
+
+## Optional
+
+- [Labs](https://labs.davlgd.com/llms.txt): Mon blog technique en anglais.

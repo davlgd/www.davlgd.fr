@@ -16,8 +16,9 @@ heading IDs and companion Markdown files. The newest post is featured.
 To add a post, copy a dated HTML file and its `.html.md` companion.
 Update the title, description, social metadata, JSON-LD dates and article
 body between `<!-- texte -->` and `<!-- /texte -->`. The HTML body and
-Markdown version are separate sources. Keep them in sync and add the
-Markdown link to `src/llms.txt`. A four-digit filename selects the New
+Markdown version are separate sources. Keep them in sync. The build updates
+`src/llms.txt` and uses the HTML URL when no Markdown companion exists.
+A four-digit filename selects the New
 Year series. Posts dated October 2 belong to the birthday series. Set
 a custom illustration in `ART` in `scripts/journal.py` or use the default
 quill. The SVG files are in `src/assets/gravures/`.
